@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".setting"
+    android:background="@color/white">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="User Info"
+            android:textSize="25dp"
+            android:textStyle="bold"
+            android:layout_marginBottom="18dp"
+            android:layout_marginTop="18dp"
+            android:textColor="@color/black">
+        </TextView>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Full Name"
+            android:id="@+id/name"
+            android:layout_marginBottom="15dp"
+            android:padding="12dp"
+            android:inputType="textPersonName"
+            android:textColor="@color/black"
+            android:background="@android:drawable/edit_text">
+        </EditText>
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="E-mail"
+            android:id="@+id/email_id"
+            android:layout_marginBottom="15dp"
+            android:padding="12dp"
+            android:textColor="@color/black"
+            android:inputType="textEmailAddress"
+            android:background="@android:drawable/edit_text">
+        </EditText>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Password"
+            android:id="@+id/password"
+            android:layout_marginBottom="15dp"
+            android:padding="12dp"
+            android:textColor="@color/black"
+            android:inputType="textPassword"
+            android:background="@android:drawable/edit_text">
+        </EditText>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="250dp"
+        android:orientation="vertical"
+        android:layout_marginLeft="15dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Theme: "
+            android:textColor="@color/black"
+            android:textSize="20dp">
+        </TextView>
+        <RadioGroup
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="15dp"
+            android:id="@+id/radioGroup">
+            <RadioButton
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Light"
+                android:textColor="@color/black"
+                android:textSize="15dp"
+                android:id="@+id/light">
+                </RadioButton>
+            <RadioButton
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dark"
+                android:textColor="@color/black"
+                android:textSize="15dp"
+                android:id="@+id/dark">
+                </RadioButton>
+        </RadioGroup>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="400dp">
+
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/saveinfo"
+            app:cornerRadius="100dp"
+            android:text="Save Information"
+            android:textSize="15dp"
+            android:backgroundTint="#33A1E0"
+            android:textColor="@color/white"
+            android:layout_marginBottom="15dp"
+            ></Button>
+
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/resetinfo"
+            app:cornerRadius="100dp"
+            android:text="Reset Information"
+            android:textSize="15dp"
+            android:backgroundTint="#33A1E0"
+            android:textColor="@color/white"
+            android:layout_marginBottom="15dp"
+            ></Button>
+
+
+    </LinearLayout>
+
+
+
+</FrameLayout>
